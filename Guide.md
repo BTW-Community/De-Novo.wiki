@@ -1,7 +1,7 @@
 ## Composting
 
 - Right click grass to get dead bushes
-- When dead bushes are fully grown, right click them to get saplings
+- When dead bushes are fully grown, right click them to get sticks
 - Craft a composter with two sticks on top of two campfires
 - Compost organic materials like sticks to get dirt and eventually maggots
 - Cook and eat maggots
