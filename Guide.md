@@ -23,3 +23,4 @@
 - Composters and cisterns will slowly fill with water every morning (or rapidly in rain)
 - Putting dirt in a composter or cistern filled with water will turn it into clay
 - Composters and cisterns filled with water act like water source blocks for farmland
+- You can move water between sources, cisterns and composters using bowl or bottles
