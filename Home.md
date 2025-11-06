@@ -8,7 +8,7 @@
 
 ## Extras
 
-- Config: Allow players to get a piece of golden dung on every HCS
 - Add a new world generation option that starts you in the nether
 - Add a new world generation option that starts you on a classic skyblock map
+- Add a new world generation option that has a single block that you can break over and over, and which keeps giving you new resources, which lets you progress through the entire mod
 
