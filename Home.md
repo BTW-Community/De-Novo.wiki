@@ -1,3 +1,5 @@
+De Novo is an addon for Better Than Wolves that lets you start with almost nothing. It makes scenarios like ocean islands or skyblock survivable, even in Standard difficulty!
+
 ## Goals
 
 - Make early game BTW more survivable, without killing all challenge, by introducing more mechanics like fishing that are tedious
