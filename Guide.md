@@ -1,3 +1,5 @@
+The mod has extensive EMI recipes, so if you know what you want, but you don't know how to get there, try looking for EMI recipes.
+
 ## Composting
 
 - Shift-right-click grass (rummage) to get dead bushes
