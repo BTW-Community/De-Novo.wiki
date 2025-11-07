@@ -29,3 +29,11 @@
 - Putting dirt into a composter or cistern filled with water will turn it into clay
 - Putting clay into a composter or cistern filled with water will infect the water with bacteria
 - Putting dirt into a composter or cistern filled with infected water will feed the bacteria and make them produce iron
+
+## Fire Pits
+
+- Ctr-place shafts to make a pile of wood
+- Set the pile of wood on fire and cover it to create a charcoal pit which will slowly turn into charcoal
+- Put down an iron ore chunk, right click it with stones, then right click it with hay, to create a lava pit
+- Put 4 charcoal pits adjacent to the lava pit, then put it on fire and cover them all, and the lava pit will turn into a lava source
+- Use the lava source to get stone or to make a nether portal
