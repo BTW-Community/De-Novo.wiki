@@ -23,6 +23,7 @@
 ## Cistern
 
 - Composters and cisterns will slowly fill with water every morning (or rapidly in rain)
+- You can fill composters and cisterns with snow
 - Composters and cisterns filled with water act like water source blocks for farmland
 - You can move water between sources, cisterns and composters using bowls or bottles
 - You can use cactus to fill a bowl with water
@@ -37,3 +38,9 @@
 - Put down an iron ore chunk, right click it with stones, then right click it with hay, to create a lava pit
 - Put 4 charcoal pits adjacent to the lava pit, then put it on fire and cover them all, and the lava pit will turn into a lava source
 - Use the lava source to get stone or to make a nether portal
+
+## Misc
+
+- Sickles let you harvest leaves and tall grass to compost
+- Flint hammer lets you break stone
+- Taking damage due to gloom will make you poop yourself
