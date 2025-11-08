@@ -36,7 +36,7 @@ The mod has extensive EMI recipes, so if you know what you want, but you don't k
 ## Fire Pits
 
 - Ctr-place shafts to make a pile of wood
-- Set the pile of wood on fire and cover it to create a charcoal pit which will slowly turn into charcoal
+- Set the pile of wood on fire using a campfire and cover it to create a charcoal pit which will slowly turn into charcoal
 - Put down an iron ore chunk, right click it with stones, then right click it with hay, to create a lava pit
 - Put 4 charcoal pits adjacent to the lava pit, then put it on fire and cover them all, and the lava pit will turn into a lava source
 - Use the lava source to get stone or to make a nether portal
