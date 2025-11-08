@@ -3,7 +3,7 @@ The mod has extensive EMI recipes, so if you know what you want, but you don't k
 ## Composting
 
 - Shift-right-click grass (rummage) to get dead bushes
-- When dead bushes are fully grown, right click them to get sticks
+- When dead bushes or saplings are fully grown, right click them to get sticks
 - Craft a composter with a stick on top of a campfire
 - Compost organic materials like sticks, cactus, or leaves to get dirt and eventually maggots
 - Cook and eat maggots
