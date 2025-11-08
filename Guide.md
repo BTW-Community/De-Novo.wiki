@@ -29,9 +29,9 @@ The mod has extensive EMI recipes, so if you know what you want, but you don't k
 - Composters and cisterns filled with water act like water source blocks for farmland
 - You can move water between sources, cisterns and composters using bowls or bottles
 - You can use cactus to fill a bowl with water
-- Putting dirt into a composter or cistern filled with water will turn it into clay
-- Putting clay into a composter or cistern filled with water will infect the water with bacteria
-- Putting dirt into a composter or cistern filled with infected water will feed the bacteria and make them produce iron
+- Putting dirt piles into a composter or cistern filled with water will turn it into clay
+- Putting clay balls into a composter or cistern filled with water will infect the water with bacteria
+- Putting dirt piles into a composter or cistern filled with infected water will feed the bacteria and make them produce iron
 
 ## Fire Pits
 
