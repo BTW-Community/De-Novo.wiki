@@ -26,7 +26,7 @@ The mod has extensive EMI recipes, so if you know what you want, but you don't k
 
 - Composters and cisterns will slowly fill with water every morning (or rapidly in rain)
 - You can fill composters and cisterns with snow
-- Composters and cisterns filled with water act like water source blocks for farmland
+- Composters and cisterns filled with water act like water source blocks for farmland hydration and the planting of sugar cane
 - You can move water between sources, cisterns and composters using bowls or bottles
 - You can use cactus to fill a bowl with water
 - Putting dirt piles into a composter or cistern filled with water will turn it into clay
